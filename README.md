@@ -32,6 +32,7 @@ From managing your personal music library to fine-tuning audio with a 10-band gr
 <img src="./image/2.png" style="height:400px">
 <img src="./image/3.png" style="height:400px">
 <img src="./image/4.png" style="height:400px">
+
 ### 🎧 Powerful Playback Experience
 
 Enjoy seamless music playback with a comprehensive set of controls.
